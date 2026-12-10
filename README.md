@@ -16,4 +16,4 @@ Veiculo
 Sistema desenvolvido em Java utilizando Programação Orientada a Objetos (POO), aplicando conceitos de encapsulamento, herança, sobrescrita de métodos (`@Override`) e polimorfismo por meio de uma coleção tipada pela superclasse `Veiculo`.
 
 ## Contribuições
-Integrantes que contribuíram nesta versão: [João Pedro Gangana França, Nome do Colega]
+Integrantes que contribuíram nesta versão: [João Pedro Gangana França]
